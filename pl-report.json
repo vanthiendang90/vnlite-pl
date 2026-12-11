@@ -1,19 +1,19 @@
 {
  "sources": {
-  "iptv-org/pl": 196,
-  "iptv-org/pol": 163,
+  "iptv-org/pl": 195,
+  "iptv-org/pol": 162,
   "free-tv/pl": 139
  },
- "entries": 498,
- "unique_urls": 221,
+ "entries": 496,
+ "unique_urls": 220,
  "probe": {
-  "bad": 118,
-  "ok": 96,
+  "bad": 119,
+  "ok": 94,
   "geo": 7
  },
- "channels": 91,
- "channels_verified": 91,
- "sources_written": 96,
+ "channels": 89,
+ "channels_verified": 89,
+ "sources_written": 94,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -21,44 +21,38 @@
   {
    "name": "4 Fun Dance",
    "url": "http://92.114.85.87:8018/play/a00k/index.m3u8",
-   "why": "variant: too slow (0.25x real time)",
-   "speed": 0.25
-  },
-  {
-   "name": "4 Fun Kids (576i)",
-   "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (0.62x real time)",
-   "speed": 0.62
-  },
-  {
-   "name": "4 Fun TV (288p) [Not 24/7]",
-   "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
    "why": "variant: too slow (0.81x real time)",
    "speed": 0.81
   },
   {
+   "name": "4 Fun Kids (576i)",
+   "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
+   "why": "variant: too slow (0.92x real time)",
+   "speed": 0.92
+  },
+  {
+   "name": "4 Fun TV (288p) [Not 24/7]",
+   "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+   "why": "variant: too slow (1.16x real time)",
+   "speed": 1.16
+  },
+  {
    "name": "Active Family HD (1080i)",
    "url": "http://92.114.85.87:8010/play/a00p/index.m3u8",
-   "why": "variant: too slow (0.09x real time)",
-   "speed": 0.09
+   "why": "variant: too slow (0.28x real time)",
+   "speed": 0.28
   },
   {
    "name": "Antena HD",
    "url": "http://92.114.85.87:8010/play/a00g/index.m3u8",
-   "why": "variant: too slow (0.31x real time)",
-   "speed": 0.31
-  },
-  {
-   "name": "AXN Black (Poland) (576i)",
-   "url": "http://92.114.85.87:8014/play/a00h/index.m3u8",
-   "why": "variant: too slow (0.27x real time)",
-   "speed": 0.27
+   "why": "variant: too slow (0.39x real time)",
+   "speed": 0.39
   },
   {
    "name": "AXN Poland (1080p)",
    "url": "http://92.114.85.87:8015/play/a00f/index.m3u8",
-   "why": "variant: too slow (0.20x real time)",
-   "speed": 0.2
+   "why": "variant: too slow (0.22x real time)",
+   "speed": 0.22
   },
   {
    "name": "AXN Spin Poland",
@@ -68,42 +62,41 @@
   {
    "name": "AXN White (Poland) (576i)",
    "url": "http://92.114.85.87:8014/play/a004/index.m3u8",
-   "why": "variant: too slow (0.56x real time)",
-   "speed": 0.56
+   "why": "variant: too slow (0.55x real time)",
+   "speed": 0.55
   },
   {
    "name": "BTB 3 (1080p)",
    "url": "https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8",
-   "why": "too slow (0.95x real time)",
-   "speed": 0.95
+   "why": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
+  },
+  {
+   "name": "BTB Info (1080p)",
+   "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
+   "why": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
   },
   {
    "name": "CANAL+ 360 (576i)",
    "url": "http://92.114.85.87:8019/play/a003/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "Canal+ Domo (576i)",
    "url": "http://92.114.85.87:8019/play/a008/index.m3u8",
-   "why": "variant: too slow (0.33x real time)",
-   "speed": 0.33
+   "why": "variant: too slow (0.18x real time)",
+   "speed": 0.18
   },
   {
    "name": "Canal+ Kuchnia (576i)",
    "url": "http://92.114.85.87:8019/play/a009/index.m3u8",
-   "why": "variant: too slow (0.18x real time)",
-   "speed": 0.18
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "Cartoon Classics (Poland)",
    "url": "https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8",
    "why": "HTTP 404"
-  },
-  {
-   "name": "Cartoon Network CEE Poland",
-   "url": "http://92.114.85.87:8007/play/a009",
-   "why": "raw ts ended early"
   },
   {
    "name": "Cartoonito CEE Poland (1080p)",
@@ -113,8 +106,8 @@
   {
    "name": "CBeebies (Poland) (576p)",
    "url": "http://92.114.85.87:8017/play/a004/index.m3u8",
-   "why": "variant: too slow (0.60x real time)",
-   "speed": 0.6
+   "why": "variant: too slow (0.64x real time)",
+   "speed": 0.64
   },
   {
    "name": "Cinemax 2 Central Europe",
@@ -129,20 +122,24 @@
   {
    "name": "Disco Polo Music (1080p)",
    "url": "http://92.114.85.87:8014/play/a007/index.m3u8",
-   "why": "variant: too slow (0.26x real time)",
-   "speed": 0.26
+   "why": "variant: too slow (0.21x real time)",
+   "speed": 0.21
+  },
+  {
+   "name": "Discovery Channel (Poland)",
+   "url": "http://46.149.222.219:18002/discoverychannel",
+   "why": "TimeoutError: timed out"
   },
   {
    "name": "Disney Junior (Poland) (576p)",
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-   "why": "variant: too slow (0.92x real time)",
-   "speed": 0.92
+   "why": "variant: too slow (0.32x real time)",
+   "speed": 0.32
   },
   {
    "name": "dlaCiebie.tv (1080p)",
    "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
-   "why": "variant: too slow (0.61x real time)",
-   "speed": 0.61
+   "why": "HTTP 404"
   },
   {
    "name": "DocuBox Polska",
@@ -157,44 +154,44 @@
   {
    "name": "Eleven Sports 1",
    "url": "http://92.114.85.87:8002/play/a00e/index.m3u8",
-   "why": "variant: too slow (0.18x real time)",
-   "speed": 0.18
+   "why": "variant: too slow (0.29x real time)",
+   "speed": 0.29
   },
   {
    "name": "Eleven Sports 2 (1080p)",
    "url": "http://92.114.85.87:8002/play/a00f/index.m3u8",
-   "why": "variant: too slow (0.23x real time)",
-   "speed": 0.23
+   "why": "variant: too slow (0.21x real time)",
+   "speed": 0.21
   },
   {
    "name": "Eleven Sports 3 (1080p)",
    "url": "http://92.114.85.87:8002/play/a00g/index.m3u8",
-   "why": "variant: too slow (0.31x real time)",
-   "speed": 0.31
+   "why": "variant: too slow (0.22x real time)",
+   "speed": 0.22
   },
   {
    "name": "Eleven Sports 4 (1080p)",
    "url": "http://92.114.85.87:8002/play/a00h/index.m3u8",
-   "why": "variant: too slow (0.28x real time)",
-   "speed": 0.28
+   "why": "variant: too slow (0.20x real time)",
+   "speed": 0.2
   },
   {
    "name": "Eska Rock TV (1080p)",
    "url": "http://92.114.85.87:8016/play/a005/index.m3u8",
-   "why": "variant: too slow (0.18x real time)",
-   "speed": 0.18
+   "why": "variant: too slow (0.41x real time)",
+   "speed": 0.41
   },
   {
    "name": "Eska TV (1080p)",
    "url": "http://92.114.85.87:8018/play/a00h/index.m3u8",
-   "why": "variant: too slow (0.25x real time)",
-   "speed": 0.25
+   "why": "variant: too slow (0.32x real time)",
+   "speed": 0.32
   },
   {
    "name": "Eska TV Extra (1080p)",
    "url": "http://92.114.85.87:8016/play/a008/index.m3u8",
-   "why": "variant: too slow (0.16x real time)",
-   "speed": 0.16
+   "why": "variant: too slow (0.21x real time)",
+   "speed": 0.21
   },
   {
    "name": "Eurosport 1 Polska (1080p)",
@@ -219,8 +216,8 @@
   {
    "name": "FightBox Poland (576i)",
    "url": "http://92.114.85.87:8003/play/a00b/index.m3u8",
-   "why": "variant: too slow (0.24x real time)",
-   "speed": 0.24
+   "why": "variant: too slow (0.27x real time)",
+   "speed": 0.27
   },
   {
    "name": "Film Mania Poland",
@@ -230,14 +227,14 @@
   {
    "name": "FILMBOX+ Action (720p)",
    "url": "http://92.114.85.87:8008/play/a007/index.m3u8",
-   "why": "variant: too slow (0.27x real time)",
-   "speed": 0.27
+   "why": "variant: too slow (0.81x real time)",
+   "speed": 0.81
   },
   {
    "name": "FILMBOX+ Comedy (720p)",
    "url": "http://92.114.85.87:8008/play/a009/index.m3u8",
-   "why": "variant: too slow (0.23x real time)",
-   "speed": 0.23
+   "why": "variant: too slow (0.28x real time)",
+   "speed": 0.28
   },
   {
    "name": "FILMBOX+ Emotion (720p)",
@@ -248,8 +245,8 @@
   {
    "name": "FILMBOX+ Festival Poland",
    "url": "http://92.114.85.87:8018/play/a009/index.m3u8",
-   "why": "variant: too slow (0.55x real time)",
-   "speed": 0.55
+   "why": "variant: too slow (0.54x real time)",
+   "speed": 0.54
   },
   {
    "name": "FILMBOX+ Hits (720p)",
@@ -259,8 +256,8 @@
   {
    "name": "Fokus TV",
    "url": "http://92.114.85.87:8018/play/a00i/index.m3u8",
-   "why": "variant: too slow (0.19x real time)",
-   "speed": 0.19
+   "why": "variant: too slow (0.25x real time)",
+   "speed": 0.25
   },
   {
    "name": "Fox (Poland) (576i)",
@@ -281,8 +278,8 @@
   {
    "name": "History (Poland) (576i)",
    "url": "http://92.114.85.87:8015/play/a00c/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.30x real time)",
+   "speed": 0.3
   },
   {
    "name": "Home TV",
@@ -295,34 +292,39 @@
    "why": "HTTP 403"
   },
   {
+   "name": "MTV (Poland)",
+   "url": "http://46.149.222.219:18002/mtvpolskahd",
+   "why": "URLError: <urlopen error timed out>"
+  },
+  {
    "name": "Nat Geo People (576i)",
    "url": "http://92.114.85.87:8016/play/a003/index.m3u8",
-   "why": "variant: too slow (0.19x real time)",
-   "speed": 0.19
+   "why": "variant: too slow (0.28x real time)",
+   "speed": 0.28
   },
   {
    "name": "National Geographic (Poland) (576i)",
    "url": "http://92.114.85.87:8006/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.31x real time)",
-   "speed": 0.31
+   "why": "variant: too slow (0.24x real time)",
+   "speed": 0.24
   },
   {
    "name": "National Geographic Wild (Poland) (576i)",
    "url": "http://92.114.85.87:8010/play/a005/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.35x real time)",
+   "speed": 0.35
   },
   {
    "name": "Newsmax Polska (576i)",
    "url": "http://92.114.85.87:8014/play/a006/index.m3u8",
-   "why": "variant: too slow (0.19x real time)",
-   "speed": 0.19
+   "why": "variant: too slow (0.24x real time)",
+   "speed": 0.24
   },
   {
    "name": "Nick Jr. (Poland) (576i)",
    "url": "http://92.114.85.87:8013/play/a004/index.m3u8",
-   "why": "variant: too slow (0.24x real time)",
-   "speed": 0.24
+   "why": "variant: too slow (0.60x real time)",
+   "speed": 0.6
   },
   {
    "name": "Nickelodeon (Poland) (1080p)",
@@ -332,36 +334,36 @@
   {
    "name": "Nicktoons (Poland) (576i)",
    "url": "http://92.114.85.87:8013/play/a008/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "Nowa TV (1080p)",
    "url": "http://92.114.85.87:8001/play/a013/index.m3u8",
-   "why": "variant: too slow (0.21x real time)",
-   "speed": 0.21
-  },
-  {
-   "name": "Paramount Network (Poland) (1080p)",
-   "url": "https://guard.sekobes.workers.dev/?url=https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3390498693",
-   "why": "HTTP 404"
+   "why": "variant: too slow (0.27x real time)",
+   "speed": 0.27
   },
   {
    "name": "Polonia 1 (576i)",
    "url": "http://92.114.85.87:8012/play/a006/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.31x real time)",
+   "speed": 0.31
   },
   {
    "name": "Polsat 1 [Not 24/7]",
    "url": "https://kotmruk.github.io/polish-potato/polsat1.m3u8",
-   "why": "too slow (0.08x real time)",
-   "speed": 0.08
+   "why": "too slow (0.09x real time)",
+   "speed": 0.09
   },
   {
    "name": "Polsat 2 (1080p)",
    "url": "http://57.128.210.196:8080/208/index.m3u8",
    "why": "URLError: <urlopen error timed out>"
+  },
+  {
+   "name": "Polsat (1080p)",
+   "url": "http://46.149.222.219:18002/polsathd",
+   "why": "TimeoutError: timed out"
   },
   {
    "name": "Polsat Film HD",
@@ -376,14 +378,14 @@
   {
    "name": "Polsat JimJam (576i)",
    "url": "http://92.114.85.87:8014/play/a00d/index.m3u8",
-   "why": "variant: too slow (0.69x real time)",
-   "speed": 0.69
+   "why": "variant: too slow (0.19x real time)",
+   "speed": 0.19
   },
   {
    "name": "Polsat Music (1080p)",
    "url": "http://92.114.85.87:8001/play/a00z/index.m3u8",
-   "why": "variant: too slow (0.42x real time)",
-   "speed": 0.42
+   "why": "variant: too slow (0.29x real time)",
+   "speed": 0.29
   },
   {
    "name": "Polsat News 2 (1080p) [Geo-blocked]",
@@ -408,8 +410,8 @@
   {
    "name": "Polsat Rodzina HD",
    "url": "http://92.114.85.87:8014/play/a00i/index.m3u8",
-   "why": "variant: too slow (0.26x real time)",
-   "speed": 0.26
+   "why": "variant: too slow (0.24x real time)",
+   "speed": 0.24
   },
   {
    "name": "Polsat Seriale (1080p)",
@@ -419,8 +421,8 @@
   {
    "name": "Polsat Seriale HD (1080i)",
    "url": "http://92.114.85.87:8014/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.17x real time)",
-   "speed": 0.17
+   "why": "variant: too slow (0.32x real time)",
+   "speed": 0.32
   },
   {
    "name": "Polsat Sport 1 (1080p)",
@@ -443,16 +445,26 @@
    "why": "HTTP 404"
   },
   {
+   "name": "Polsat Sport Premium 1",
+   "url": "http://46.149.222.219:18002/polsatsportpremium1",
+   "why": "TimeoutError: timed out"
+  },
+  {
+   "name": "Polsat Sport Premium 2",
+   "url": "http://46.149.222.219:18002/polsatsportpremium2",
+   "why": "TimeoutError: timed out"
+  },
+  {
    "name": "Polsat Viasat Explore",
    "url": "http://92.114.85.87:8014/play/a00g/index.m3u8",
-   "why": "variant: too slow (0.25x real time)",
-   "speed": 0.25
+   "why": "variant: too slow (0.42x real time)",
+   "speed": 0.42
   },
   {
    "name": "Polsat Viasat Nature",
    "url": "http://92.114.85.87:8016/play/a004/index.m3u8",
-   "why": "variant: too slow (0.26x real time)",
-   "speed": 0.26
+   "why": "variant: too slow (0.27x real time)",
+   "speed": 0.27
   },
   {
    "name": "Power TV (Poland)",
@@ -460,26 +472,20 @@
    "why": "HTTP 404"
   },
   {
-   "name": "Puls 2 (1080p)",
-   "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
-   "why": "variant: too slow (1.00x real time)",
-   "speed": 1.0
-  },
-  {
    "name": "Puls 2 HD (1080p)",
    "url": "http://193.24.244.60:1001/udp/239.254.4.122:6060",
    "why": "URLError: <urlopen error timed out>"
   },
   {
+   "name": "RADIO CLUB DJ TV",
+   "url": "https://radioclubdj.pro/stream/tv.m3u8",
+   "why": "too slow (1.16x real time)",
+   "speed": 1.16
+  },
+  {
    "name": "Radio RAM (1080p)",
    "url": "https://1888165924.rsc.cdn77.org/live/RadioRAM/playlist.m3u8",
    "why": "HTTP 404"
-  },
-  {
-   "name": "Radiowa Czworka (1080p)",
-   "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
-   "why": "variant: too slow (1.09x real time)",
-   "speed": 1.09
   },
   {
    "name": "Remonty TV (1080p)",
@@ -489,73 +495,55 @@
   {
    "name": "Romance TV (576i)",
    "url": "http://92.114.85.87:8009/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.30x real time)",
-   "speed": 0.3
+   "why": "variant: too slow (0.48x real time)",
+   "speed": 0.48
   },
   {
    "name": "Sci Fi (Poland) (1080p)",
    "url": "http://92.114.85.87:8003/play/a007/index.m3u8",
-   "why": "variant: too slow (0.21x real time)",
-   "speed": 0.21
+   "why": "variant: too slow (0.35x real time)",
+   "speed": 0.35
   },
   {
    "name": "Stars TV (1080p)",
    "url": "http://92.114.85.87:8001/play/a00o/index.m3u8",
-   "why": "variant: too slow (0.30x real time)",
-   "speed": 0.3
-  },
-  {
-   "name": "Stopklatka TV",
-   "url": "http://92.114.85.87:8018/play/a004/index.m3u8",
-   "why": "variant: too slow (0.53x real time)",
-   "speed": 0.53
-  },
-  {
-   "name": "Sundance TV (576i)",
-   "url": "http://92.114.85.87:8003/play/a004/index.m3u8",
-   "why": "variant: too slow (0.57x real time)",
-   "speed": 0.57
-  },
-  {
-   "name": "Super Polsat",
-   "url": "http://92.114.85.87:8004/play/a00c/index.m3u8",
-   "why": "variant: too slow (0.24x real time)",
-   "speed": 0.24
-  },
-  {
-   "name": "Szlagier TV",
-   "url": "http://92.114.85.87:8010/play/a00l/index.m3u8",
-   "why": "variant: too slow (1.08x real time)",
-   "speed": 1.08
-  },
-  {
-   "name": "TeenNick (Poland) (576i)",
-   "url": "http://92.114.85.87:8010/play/a009/index.m3u8",
    "why": "variant: too slow (0.25x real time)",
    "speed": 0.25
   },
   {
+   "name": "Sundance TV (576i)",
+   "url": "http://92.114.85.87:8003/play/a004/index.m3u8",
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
+  },
+  {
+   "name": "Super Polsat",
+   "url": "http://92.114.85.87:8004/play/a00c/index.m3u8",
+   "why": "variant: too slow (0.25x real time)",
+   "speed": 0.25
+  },
+  {
+   "name": "Szlagier TV",
+   "url": "http://92.114.85.87:8010/play/a00l/index.m3u8",
+   "why": "variant: too slow (0.69x real time)",
+   "speed": 0.69
+  },
+  {
    "name": "Tele5 (576i)",
    "url": "http://92.114.85.87:8012/play/a005/index.m3u8",
-   "why": "variant: too slow (0.36x real time)",
-   "speed": 0.36
+   "why": "variant: too slow (1.22x real time)",
+   "speed": 1.22
   },
   {
    "name": "Teletoon+ HD (1080i)",
    "url": "http://92.114.85.87:8009/play/a006/index.m3u8",
-   "why": "variant: too slow (0.36x real time)",
-   "speed": 0.36
+   "why": "variant: too slow (0.22x real time)",
+   "speed": 0.22
   },
   {
    "name": "Telewizja Jaslo (720p)",
    "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
    "why": "not a playlist (unknown)"
-  },
-  {
-   "name": "Telewizja Regionalna Zary",
-   "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
-   "why": "variant: too slow (0.85x real time)",
-   "speed": 0.85
   },
   {
    "name": "Telewizja Relax (1080p)",
@@ -565,8 +553,13 @@
   {
    "name": "Travel Channel (Poland) (576i)",
    "url": "http://92.114.85.87:8011/play/a00d/index.m3u8",
-   "why": "variant: too slow (0.19x real time)",
-   "speed": 0.19
+   "why": "variant: too slow (0.30x real time)",
+   "speed": 0.3
+  },
+  {
+   "name": "TV4 (Poland) (1080p)",
+   "url": "http://46.149.222.219:18002/tv4hd",
+   "why": "TimeoutError: timed out"
   },
   {
    "name": "TV6 (1080p)",
@@ -574,22 +567,16 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "TV Okazje (576i)",
-   "url": "http://92.114.85.87:8014/play/a008/index.m3u8",
-   "why": "variant: too slow (0.45x real time)",
-   "speed": 0.45
-  },
-  {
    "name": "TV Republika",
    "url": "http://92.114.85.87:8018/play/a008/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "TVC (Poland)",
    "url": "http://92.114.85.87:8010/play/a00m/index.m3u8",
-   "why": "variant: too slow (1.10x real time)",
-   "speed": 1.1
+   "why": "variant: too slow (1.16x real time)",
+   "speed": 1.16
   },
   {
    "name": "TVC Super",
@@ -605,8 +592,19 @@
   {
    "name": "TVK Stella (576p)",
    "url": "https://stream.tvkstella.pl/stella/stella.m3u8",
-   "why": "too slow (1.24x real time)",
-   "speed": 1.24
+   "why": "too slow (1.16x real time)",
+   "speed": 1.16
+  },
+  {
+   "name": "TVP2",
+   "url": "http://46.149.222.219:18002/tvp2hd",
+   "why": "TimeoutError: timed out"
+  },
+  {
+   "name": "TVS (Poland)",
+   "url": "http://92.114.85.87:8010/play/a00e/index.m3u8",
+   "why": "variant: too slow (0.33x real time)",
+   "speed": 0.33
   },
   {
    "name": "TVT (Poland) (720p)",
@@ -621,20 +619,20 @@
   {
    "name": "Viasat Epic Drama Poland (1080p)",
    "url": "http://92.114.85.87:8001/play/a00x/index.m3u8",
-   "why": "variant: too slow (0.34x real time)",
-   "speed": 0.34
+   "why": "variant: too slow (0.36x real time)",
+   "speed": 0.36
   },
   {
    "name": "Viasat True Crime",
    "url": "http://92.114.85.87:8010/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.24x real time)",
+   "speed": 0.24
   },
   {
    "name": "VOX Music TV (1080p)",
    "url": "http://92.114.85.87:8016/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.29x real time)",
-   "speed": 0.29
+   "why": "variant: too slow (0.21x real time)",
+   "speed": 0.21
   },
   {
    "name": "WP TV (576i)",
@@ -644,8 +642,8 @@
   {
    "name": "AXN Spin (576i)",
    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
-   "why": "variant: too slow (0.23x real time)",
-   "speed": 0.23
+   "why": "variant: too slow (0.98x real time)",
+   "speed": 0.98
   },
   {
    "name": "Cartoonito CEE",
@@ -660,20 +658,20 @@
   {
    "name": "Crime + Investigation Polsat (576i) Ⓢ",
    "url": "http://92.114.85.87:8015/play/a00d/index.m3u8",
-   "why": "variant: too slow (0.28x real time)",
-   "speed": 0.28
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "FILMBOX+ Hits (576i) Ⓢ",
    "url": "http://92.114.85.87:8008/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.29x real time)",
-   "speed": 0.29
+   "why": "variant: too slow (0.26x real time)",
+   "speed": 0.26
   },
   {
    "name": "Nickelodeon (Poland) (576i) Ⓢ",
    "url": "http://92.114.85.87:8013/play/a005/index.m3u8",
-   "why": "variant: too slow (0.54x real time)",
-   "speed": 0.54
+   "why": "variant: too slow (0.92x real time)",
+   "speed": 0.92
   },
   {
    "name": "Top Movies Polska (1080p)",
@@ -698,14 +696,14 @@
   {
    "name": "TVP Kultura (1080p)",
    "url": "http://92.114.85.87:8006/play/a007/index.m3u8",
-   "why": "variant: too slow (0.22x real time)",
-   "speed": 0.22
+   "why": "variant: too slow (0.42x real time)",
+   "speed": 0.42
   },
   {
    "name": "TVP Seriale (1080p)",
    "url": "http://92.114.85.87:8019/play/a00a/index.m3u8",
-   "why": "variant: too slow (0.24x real time)",
-   "speed": 0.24
+   "why": "variant: too slow (0.22x real time)",
+   "speed": 0.22
   },
   {
    "name": "Wydarzenia 24 (576i) Ⓢ",
@@ -716,8 +714,8 @@
   {
    "name": "Zoom TV (576i) Ⓢ",
    "url": "http://92.114.85.87:8001/play/a00y/index.m3u8",
-   "why": "variant: too slow (0.55x real time)",
-   "speed": 0.55
+   "why": "variant: too slow (0.51x real time)",
+   "speed": 0.51
   }
  ]
 }
