@@ -7,13 +7,13 @@
  "entries": 498,
  "unique_urls": 221,
  "probe": {
-  "bad": 126,
-  "ok": 88,
-  "geo": 7
+  "bad": 124,
+  "ok": 87,
+  "geo": 10
  },
- "channels": 84,
- "channels_verified": 84,
- "sources_written": 88,
+ "channels": 83,
+ "channels_verified": 83,
+ "sources_written": 87,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -26,14 +26,14 @@
   {
    "name": "4 Fun Kids (576i)",
    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (0.48x real time)",
-   "speed": 0.48
+   "why": "variant: too slow (0.54x real time)",
+   "speed": 0.54
   },
   {
    "name": "4 Fun TV (288p) [Not 24/7]",
    "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
-   "why": "variant: too slow (0.51x real time)",
-   "speed": 0.51
+   "why": "variant: too slow (0.69x real time)",
+   "speed": 0.69
   },
   {
    "name": "Active Family HD (1080i)",
@@ -133,18 +133,18 @@
   {
    "name": "Disney Junior (Poland) (576p)",
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-   "why": "HTTP 404"
+   "why": "URLError: <urlopen error timed out>"
   },
   {
    "name": "dlaCiebie.tv (1080p)",
    "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
-   "why": "variant: too slow (0.44x real time)",
-   "speed": 0.44
+   "why": "variant: too slow (0.45x real time)",
+   "speed": 0.45
   },
   {
    "name": "DocuBox Polska",
    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758",
-   "why": "HTTP 429"
+   "why": "TimeoutError: The read operation timed out"
   },
   {
    "name": "Echo24 (720p)",
@@ -199,12 +199,12 @@
   {
    "name": "Eurosport 3 Polska (1080p)",
    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-   "why": "HTTP 429"
+   "why": "HTTP 403"
   },
   {
    "name": "Eurosport 4 Polska (1080p)",
    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-   "why": "HTTP 429"
+   "why": "HTTP 403"
   },
   {
    "name": "FightBox Poland (576i)",
@@ -249,7 +249,7 @@
   {
    "name": "Gametoon Polska",
    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115121417365d361fa7f9",
-   "why": "HTTP 429"
+   "why": "HTTP 403"
   },
   {
    "name": "Hard Knocks Fighting Championship (720p)",
@@ -265,6 +265,11 @@
    "name": "Home TV",
    "url": "http://92.114.85.87:8010/play/a00h/index.m3u8",
    "why": "URLError: <urlopen error timed out>"
+  },
+  {
+   "name": "ITVN Extra",
+   "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363",
+   "why": "TimeoutError: The read operation timed out"
   },
   {
    "name": "Mango (Poland) (1080p) [Geo-blocked]",
@@ -324,8 +329,8 @@
   {
    "name": "Polsat 1 [Not 24/7]",
    "url": "https://kotmruk.github.io/polish-potato/polsat1.m3u8",
-   "why": "too slow (0.09x real time)",
-   "speed": 0.09
+   "why": "too slow (0.10x real time)",
+   "speed": 0.1
   },
   {
    "name": "Polsat 2 (1080p)",
@@ -440,8 +445,8 @@
   {
    "name": "Puls 2 (1080p)",
    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
-   "why": "variant: too slow (1.14x real time)",
-   "speed": 1.14
+   "why": "variant: too slow (1.05x real time)",
+   "speed": 1.05
   },
   {
    "name": "Puls 2 HD (1080p)",
@@ -451,8 +456,8 @@
   {
    "name": "RADIO CLUB DJ TV",
    "url": "https://radioclubdj.pro/stream/tv.m3u8",
-   "why": "too slow (1.02x real time)",
-   "speed": 1.02
+   "why": "too slow (1.04x real time)",
+   "speed": 1.04
   },
   {
    "name": "Radio RAM (1080p)",
@@ -462,8 +467,8 @@
   {
    "name": "Radiowa Czworka (1080p)",
    "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
-   "why": "variant: too slow (0.73x real time)",
-   "speed": 0.73
+   "why": "variant: too slow (0.75x real time)",
+   "speed": 0.75
   },
   {
    "name": "Remonty TV (1080p)",
@@ -523,8 +528,8 @@
   {
    "name": "Telewizja Regionalna Zary",
    "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
-   "why": "variant: too slow (1.21x real time)",
-   "speed": 1.21
+   "why": "variant: too slow (0.72x real time)",
+   "speed": 0.72
   },
   {
    "name": "Telewizja Relax (1080p)",
@@ -554,20 +559,14 @@
   {
    "name": "TV Puls (1080p)",
    "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
-   "why": "variant: too slow (1.14x real time)",
-   "speed": 1.14
+   "why": "variant: too slow (1.16x real time)",
+   "speed": 1.16
   },
   {
    "name": "TV Puls HD (1080p)",
    "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
-   "why": "variant: too slow (1.06x real time)",
-   "speed": 1.06
-  },
-  {
-   "name": "TV Regionalna Lubin (1080p)",
-   "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8",
-   "why": "variant: too slow (1.07x real time)",
-   "speed": 1.07
+   "why": "variant: too slow (1.26x real time)",
+   "speed": 1.26
   },
   {
    "name": "TV Republika",
@@ -605,6 +604,12 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
+   "name": "Twoja.TV (1080p)",
+   "url": "https://stream.twoja.tv/ttv_hls/live.m3u8",
+   "why": "variant: too slow (1.26x real time)",
+   "speed": 1.26
+  },
+  {
    "name": "Viasat Epic Drama Poland (1080p)",
    "url": "http://92.114.85.87:8001/play/a00x/index.m3u8",
    "why": "URLError: <urlopen error timed out>"
@@ -627,14 +632,13 @@
   {
    "name": "AXN Spin (576i)",
    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
-   "why": "variant: too slow (1.24x real time)",
-   "speed": 1.24
+   "why": "variant: too slow (1.21x real time)",
+   "speed": 1.21
   },
   {
    "name": "ITVN Europe",
    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362",
-   "why": "live: playlist not advancing",
-   "speed": 6.04
+   "why": "TimeoutError: The read operation timed out"
   },
   {
    "name": "4 Fun TV Ⓢ",
