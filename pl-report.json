@@ -7,13 +7,13 @@
  "entries": 393,
  "unique_urls": 208,
  "probe": {
-  "bad": 103,
-  "ok": 97,
-  "geo": 8
+  "bad": 104,
+  "ok": 92,
+  "geo": 12
  },
- "channels": 93,
- "channels_verified": 93,
- "sources_written": 97,
+ "channels": 87,
+ "channels_verified": 87,
+ "sources_written": 92,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -21,14 +21,13 @@
   {
    "name": "4 Fun Kids (576i)",
    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (0.73x real time)",
-   "speed": 0.73
+   "why": "variant: too slow (1.25x real time)",
+   "speed": 1.25
   },
   {
-   "name": "4 Fun TV (288p) [Not 24/7]",
-   "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
-   "why": "variant: too slow (0.64x real time)",
-   "speed": 0.64
+   "name": "AMC Europe Poland (720p)",
+   "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
+   "why": "HTTP 403"
   },
   {
    "name": "AXN Spin Poland",
@@ -69,6 +68,17 @@
    "name": "Discovery Channel (Poland)",
    "url": "http://46.149.222.219:18002/discoverychannel",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  {
+   "name": "Disney Junior (Poland) (576p)",
+   "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
+   "why": "HTTP 404"
+  },
+  {
+   "name": "dlaCiebie.tv (1080p)",
+   "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
+   "why": "variant: too slow (0.60x real time)",
+   "speed": 0.6
   },
   {
    "name": "Echo24 (720p)",
@@ -113,8 +123,7 @@
   {
    "name": "ITVN Extra",
    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363",
-   "why": "live: playlist not advancing",
-   "speed": 10.3
+   "why": "TimeoutError: The read operation timed out"
   },
   {
    "name": "Mango (Poland) (1080p) [Geo-blocked]",
@@ -127,9 +136,24 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   {
+   "name": "Music TV PL (576p)",
+   "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8",
+   "why": "HTTP 403"
+  },
+  {
    "name": "PanerexTV (720p)",
    "url": "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8",
    "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "name": "Paramount Network (Poland) (1080p)",
+   "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
+   "why": "HTTP 403"
+  },
+  {
+   "name": "Polonia 1 (576p)",
+   "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8",
+   "why": "HTTP 403"
   },
   {
    "name": "Polsat 1 [Not 24/7]",
@@ -220,12 +244,22 @@
   {
    "name": "Radiowa Czworka (1080p)",
    "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
-   "why": "variant: too slow (1.19x real time)",
-   "speed": 1.19
+   "why": "variant: too slow (1.13x real time)",
+   "speed": 1.13
   },
   {
    "name": "Remonty TV (1080p)",
    "url": "https://prx-y5cf8.4vod.tv/playout/repl-abr67/index.m3u8",
+   "why": "HTTP 404"
+  },
+  {
+   "name": "Telewizja Jaslo (720p)",
+   "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
+   "why": "not a playlist (unknown)"
+  },
+  {
+   "name": "Telewizja Luban (720p) [Not 24/7]",
+   "url": "http://stream.herissons.cloud/hls/tvluban.m3u8",
    "why": "HTTP 404"
   },
   {
@@ -249,12 +283,6 @@
    "why": "HTTP 403"
   },
   {
-   "name": "TV Puls (1080p)",
-   "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
-   "why": "variant: too slow (1.17x real time)",
-   "speed": 1.17
-  },
-  {
    "name": "TVP2",
    "url": "http://46.149.222.219:18002/tvp2hd",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
@@ -270,16 +298,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "AXN Spin (576i)",
-   "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
-   "why": "variant: too slow (1.18x real time)",
-   "speed": 1.18
-  },
-  {
    "name": "ITVN Europe",
    "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362",
-   "why": "live: playlist not advancing",
-   "speed": 2.27
+   "why": "TimeoutError: The read operation timed out"
   },
   {
    "name": "4 Fun Dance Ⓢ",
