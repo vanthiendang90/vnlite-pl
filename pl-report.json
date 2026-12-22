@@ -1,19 +1,19 @@
 {
  "sources": {
-  "iptv-org/pl": 137,
-  "iptv-org/pol": 117,
+  "iptv-org/pl": 136,
+  "iptv-org/pol": 116,
   "free-tv/pl": 139
  },
- "entries": 393,
+ "entries": 391,
  "unique_urls": 208,
  "probe": {
-  "bad": 104,
-  "ok": 92,
-  "geo": 12
+  "bad": 107,
+  "geo": 13,
+  "ok": 88
  },
- "channels": 87,
- "channels_verified": 87,
- "sources_written": 92,
+ "channels": 83,
+ "channels_verified": 83,
+ "sources_written": 88,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -21,8 +21,14 @@
   {
    "name": "4 Fun Kids (576i)",
    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (1.25x real time)",
-   "speed": 1.25
+   "why": "variant: too slow (0.33x real time)",
+   "speed": 0.33
+  },
+  {
+   "name": "4 Fun TV (288p) [Not 24/7]",
+   "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
+   "why": "variant: too slow (0.77x real time)",
+   "speed": 0.77
   },
   {
    "name": "AMC Europe Poland (720p)",
@@ -33,6 +39,12 @@
    "name": "AXN Spin Poland",
    "url": "https://polska.hach.workers.dev/14847.m3u8",
    "why": "HTTP 404"
+  },
+  {
+   "name": "Bialogardzka Telewizja Kablowa (1080p)",
+   "url": "https://bsmbialogard.pl/live/index.m3u8",
+   "why": "variant: too slow (1.07x real time)",
+   "speed": 1.07
   },
   {
    "name": "BTB 3 (1080p)",
@@ -65,40 +77,21 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "Discovery Channel (Poland)",
-   "url": "http://46.149.222.219:18002/discoverychannel",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
    "name": "Disney Junior (Poland) (576p)",
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-   "why": "HTTP 404"
+   "why": "variant: too slow (1.24x real time)",
+   "speed": 1.24
   },
   {
    "name": "dlaCiebie.tv (1080p)",
    "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
-   "why": "variant: too slow (0.60x real time)",
-   "speed": 0.6
+   "why": "variant: too slow (0.42x real time)",
+   "speed": 0.42
   },
   {
    "name": "Echo24 (720p)",
    "url": "https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8",
    "why": "HTTP 403"
-  },
-  {
-   "name": "Eska Rock TV (1080p)",
-   "url": "http://46.149.222.219:18002/eskarocktv",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
-   "name": "Eska TV (1080p)",
-   "url": "http://46.149.222.219:18002/eskatvhd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
-   "name": "Eska TV Extra (1080p)",
-   "url": "http://46.149.222.219:18002/eskatvextrahd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   {
    "name": "Eurosport 1 Polska (1080p)",
@@ -131,11 +124,6 @@
    "why": "HTTP 403"
   },
   {
-   "name": "MTV (Poland)",
-   "url": "http://46.149.222.219:18002/mtvpolskahd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  {
    "name": "Music TV PL (576p)",
    "url": "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8",
    "why": "HTTP 403"
@@ -158,8 +146,8 @@
   {
    "name": "Polsat 1 [Not 24/7]",
    "url": "https://kotmruk.github.io/polish-potato/polsat1.m3u8",
-   "why": "too slow (0.09x real time)",
-   "speed": 0.09
+   "why": "segment too small (0 B)",
+   "speed": 0.76
   },
   {
    "name": "Polsat 2 (1080p)",
@@ -167,9 +155,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "Polsat (1080p)",
-   "url": "http://46.149.222.219:18002/polsathd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "name": "Polsat (1080p) [Geo-blocked]",
+   "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd",
+   "why": "HTTP 403"
   },
   {
    "name": "Polsat Film HD",
@@ -222,19 +210,26 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "Polsat Sport Premium 1",
-   "url": "http://46.149.222.219:18002/polsatsportpremium1",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "name": "Polsat X",
+   "url": "https://bingbang.kotmiuaczek.workers.dev/?id=1594464",
+   "why": "not a playlist (unknown)"
   },
   {
-   "name": "Polsat Sport Premium 2",
-   "url": "http://46.149.222.219:18002/polsatsportpremium2",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "name": "Puls 2 (1080p)",
+   "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+   "why": "variant: too slow (1.22x real time)",
+   "speed": 1.22
   },
   {
    "name": "Puls 2 HD (1080p)",
    "url": "http://193.24.244.60:1001/udp/239.254.4.122:6060",
    "why": "URLError: <urlopen error timed out>"
+  },
+  {
+   "name": "RADIO CLUB DJ TV",
+   "url": "https://radioclubdj.pro/stream/tv.m3u8",
+   "why": "too slow (1.11x real time)",
+   "speed": 1.11
   },
   {
    "name": "Radio RAM (1080p)",
@@ -244,8 +239,7 @@
   {
    "name": "Radiowa Czworka (1080p)",
    "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
-   "why": "variant: too slow (1.13x real time)",
-   "speed": 1.13
+   "why": "HTTP 404"
   },
   {
    "name": "Remonty TV (1080p)",
@@ -253,14 +247,15 @@
    "why": "HTTP 404"
   },
   {
-   "name": "Telewizja Jaslo (720p)",
-   "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
-   "why": "not a playlist (unknown)"
-  },
-  {
    "name": "Telewizja Luban (720p) [Not 24/7]",
    "url": "http://stream.herissons.cloud/hls/tvluban.m3u8",
    "why": "HTTP 404"
+  },
+  {
+   "name": "Telewizja Regionalna Zary",
+   "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
+   "why": "variant: too slow (0.69x real time)",
+   "speed": 0.69
   },
   {
    "name": "Telewizja Relax (1080p)",
@@ -268,9 +263,9 @@
    "why": "HTTP 404"
   },
   {
-   "name": "TV4 (Poland) (1080p)",
-   "url": "http://46.149.222.219:18002/tv4hd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "name": "TV4 (Poland) (1080p) [Geo-blocked]",
+   "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd",
+   "why": "HTTP 403"
   },
   {
    "name": "TV6 (1080p)",
@@ -283,9 +278,40 @@
    "why": "HTTP 403"
   },
   {
+   "name": "TV Regionalna Lubin (1080p)",
+   "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8",
+   "why": "variant: too slow (0.42x real time)",
+   "speed": 0.42
+  },
+  {
+   "name": "TVK Stella (576p)",
+   "url": "https://stream.tvkstella.pl/stella/stella.m3u8",
+   "why": "too slow (1.28x real time)",
+   "speed": 1.28
+  },
+  {
    "name": "TVP2",
-   "url": "http://46.149.222.219:18002/tvp2hd",
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "url": "https://tvpi.bartek.lol/tvp2.m3u8",
+   "why": "variant: too slow (1.22x real time)",
+   "speed": 1.22
+  },
+  {
+   "name": "TVP Dokument",
+   "url": "https://tvpi.bartek.lol/tvpdokument.m3u8",
+   "why": "variant: too slow (0.90x real time)",
+   "speed": 0.9
+  },
+  {
+   "name": "TVP Nauka (1080p)",
+   "url": "https://tvpi.bartek.lol/tvpnauka.m3u8",
+   "why": "variant: too slow (1.09x real time)",
+   "speed": 1.09
+  },
+  {
+   "name": "TVP Sport (1080p)",
+   "url": "https://tvpi.bartek.lol/tvpsport.m3u8",
+   "why": "variant: too slow (0.72x real time)",
+   "speed": 0.72
   },
   {
    "name": "TVT (Poland) (720p)",
@@ -296,6 +322,18 @@
    "name": "TVT Zgorzelec (576p) [Not 24/7]",
    "url": "http://gargoyle.tomkow.pl/hls/tvt.m3u8",
    "why": "URLError: <urlopen error timed out>"
+  },
+  {
+   "name": "Twoja.TV (1080p)",
+   "url": "https://stream.twoja.tv/ttv_hls/live.m3u8",
+   "why": "variant: too slow (1.28x real time)",
+   "speed": 1.28
+  },
+  {
+   "name": "AXN Spin (576i)",
+   "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
+   "why": "variant: too slow (1.29x real time)",
+   "speed": 1.29
   },
   {
    "name": "ITVN Europe",
@@ -546,11 +584,6 @@
    "name": "Travel Channel (Poland) (576i) Ⓢ",
    "url": "http://92.114.85.87:8011/play/a00d/index.m3u8",
    "why": "URLError: <urlopen error timed out>"
-  },
-  {
-   "name": "TV4 (Poland) (1080p) [Geo-blocked]",
-   "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd",
-   "why": "HTTP 403"
   },
   {
    "name": "TV Okazje (576i) Ⓢ",
