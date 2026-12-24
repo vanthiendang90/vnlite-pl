@@ -1,19 +1,19 @@
 {
  "sources": {
-  "iptv-org/pl": 135,
-  "iptv-org/pol": 116,
+  "iptv-org/pl": 136,
+  "iptv-org/pol": 117,
   "free-tv/pl": 139
  },
- "entries": 390,
- "unique_urls": 207,
+ "entries": 392,
+ "unique_urls": 208,
  "probe": {
-  "bad": 101,
-  "ok": 90,
+  "bad": 100,
+  "ok": 92,
   "geo": 16
  },
- "channels": 85,
- "channels_verified": 85,
- "sources_written": 90,
+ "channels": 88,
+ "channels_verified": 88,
+ "sources_written": 92,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -21,25 +21,19 @@
   {
    "name": "4 Fun Kids (576i)",
    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (0.26x real time)",
-   "speed": 0.26
+   "why": "variant: too slow (0.30x real time)",
+   "speed": 0.3
   },
   {
    "name": "4 Fun TV (288p) [Not 24/7]",
    "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
-   "why": "variant: too slow (0.53x real time)",
-   "speed": 0.53
+   "why": "variant: too slow (0.25x real time)",
+   "speed": 0.25
   },
   {
    "name": "AXN Spin Poland",
    "url": "https://polska.hach.workers.dev/14847.m3u8",
    "why": "HTTP 404"
-  },
-  {
-   "name": "Bialogardzka Telewizja Kablowa (1080p)",
-   "url": "https://bsmbialogard.pl/live/index.m3u8",
-   "why": "variant: too slow (0.80x real time)",
-   "speed": 0.8
   },
   {
    "name": "BTB 3 (1080p)",
@@ -69,13 +63,14 @@
   {
    "name": "Disney Junior (Poland) (576p)",
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-   "why": "HTTP 404"
+   "why": "variant: too slow (0.45x real time)",
+   "speed": 0.45
   },
   {
    "name": "dlaCiebie.tv (1080p)",
    "url": "https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8",
-   "why": "variant: too slow (0.44x real time)",
-   "speed": 0.44
+   "why": "variant: too slow (0.41x real time)",
+   "speed": 0.41
   },
   {
    "name": "Echo24 (720p)",
@@ -103,11 +98,6 @@
    "why": "HTTP 504"
   },
   {
-   "name": "ITVN Extra",
-   "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363",
-   "why": "HTTP 302"
-  },
-  {
    "name": "Mango (Poland) (1080p) [Geo-blocked]",
    "url": "https://lb2.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8",
    "why": "HTTP 403"
@@ -121,7 +111,7 @@
    "name": "Polsat 1 [Not 24/7]",
    "url": "https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8",
    "why": "segment too small (0 B)",
-   "speed": 2.02
+   "speed": 1.89
   },
   {
    "name": "Polsat 2 (1080p)",
@@ -189,6 +179,12 @@
    "why": "not a playlist (unknown)"
   },
   {
+   "name": "Puls 2 (1080p)",
+   "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+   "why": "variant: too slow (1.24x real time)",
+   "speed": 1.24
+  },
+  {
    "name": "Puls 2 HD (1080p)",
    "url": "http://193.24.244.60:1001/udp/239.254.4.122:6060",
    "why": "URLError: <urlopen error timed out>"
@@ -196,8 +192,8 @@
   {
    "name": "RADIO CLUB DJ TV",
    "url": "https://radioclubdj.pro/stream/tv.m3u8",
-   "why": "too slow (0.96x real time)",
-   "speed": 0.96
+   "why": "too slow (0.99x real time)",
+   "speed": 0.99
   },
   {
    "name": "Radio RAM (1080p)",
@@ -207,8 +203,8 @@
   {
    "name": "Radiowa Czworka (1080p)",
    "url": "https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8",
-   "why": "variant: too slow (0.95x real time)",
-   "speed": 0.95
+   "why": "variant: too slow (0.71x real time)",
+   "speed": 0.71
   },
   {
    "name": "Remonty TV (1080p)",
@@ -216,20 +212,10 @@
    "why": "HTTP 404"
   },
   {
-   "name": "Telewizja Jaslo (720p)",
-   "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
-   "why": "not a playlist (unknown)"
-  },
-  {
-   "name": "Telewizja Luban (720p) [Not 24/7]",
-   "url": "http://stream.herissons.cloud/hls/tvluban.m3u8",
-   "why": "HTTP 404"
-  },
-  {
    "name": "Telewizja Regionalna Zary",
    "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
-   "why": "variant: too slow (1.05x real time)",
-   "speed": 1.05
+   "why": "variant: too slow (0.62x real time)",
+   "speed": 0.62
   },
   {
    "name": "Telewizja Relax (1080p)",
@@ -252,16 +238,28 @@
    "why": "HTTP 403"
   },
   {
+   "name": "TV Puls (1080p)",
+   "url": "https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8",
+   "why": "variant: too slow (0.86x real time)",
+   "speed": 0.86
+  },
+  {
+   "name": "TV Puls HD (1080p)",
+   "url": "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8",
+   "why": "variant: too slow (1.10x real time)",
+   "speed": 1.1
+  },
+  {
    "name": "TV Regionalna Lubin (1080p)",
    "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8",
-   "why": "variant: too slow (1.01x real time)",
-   "speed": 1.01
+   "why": "variant: too slow (0.72x real time)",
+   "speed": 0.72
   },
   {
    "name": "TVK Stella (576p)",
    "url": "https://stream.tvkstella.pl/stella/stella.m3u8",
-   "why": "too slow (1.22x real time)",
-   "speed": 1.22
+   "why": "too slow (1.29x real time)",
+   "speed": 1.29
   },
   {
    "name": "TVP2",
@@ -311,8 +309,8 @@
   {
    "name": "AXN Spin (576i)",
    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
-   "why": "variant: too slow (1.04x real time)",
-   "speed": 1.04
+   "why": "variant: too slow (0.72x real time)",
+   "speed": 0.72
   },
   {
    "name": "ITVN Europe",
