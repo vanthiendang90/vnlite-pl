@@ -1,19 +1,19 @@
 {
  "sources": {
-  "iptv-org/pl": 116,
-  "iptv-org/pol": 99,
+  "iptv-org/pl": 115,
+  "iptv-org/pol": 98,
   "free-tv/pl": 139
  },
- "entries": 354,
- "unique_urls": 190,
+ "entries": 352,
+ "unique_urls": 189,
  "probe": {
-  "bad": 84,
-  "ok": 90,
+  "bad": 85,
+  "ok": 88,
   "geo": 16
  },
- "channels": 85,
- "channels_verified": 85,
- "sources_written": 90,
+ "channels": 83,
+ "channels_verified": 83,
+ "sources_written": 88,
  "geo_marked": 0,
  "duplicates_dropped": 0,
  "local_ok_urls": 0,
@@ -21,14 +21,14 @@
   {
    "name": "4 Fun Kids (576i)",
    "url": "https://stream.4fun.tv:8889/hls/4fk.m3u8",
-   "why": "variant: too slow (0.80x real time)",
-   "speed": 0.8
+   "why": "variant: too slow (0.58x real time)",
+   "speed": 0.58
   },
   {
    "name": "4 Fun TV (288p) [Not 24/7]",
    "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
-   "why": "variant: too slow (0.21x real time)",
-   "speed": 0.21
+   "why": "variant: too slow (1.26x real time)",
+   "speed": 1.26
   },
   {
    "name": "BTB Info (1080p)",
@@ -36,10 +36,16 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
+   "name": "Crime + Investigation Polsat (1080p)",
+   "url": "http://185.227.34.179:8080/ci_polsat_hd/index.m3u8",
+   "why": "variant: live: playlist not advancing",
+   "speed": 7.83
+  },
+  {
    "name": "Disney Junior (Poland) (576p)",
    "url": "http://111.88.7.92:8000/play/a00o/index.m3u8",
-   "why": "variant: too slow (0.77x real time)",
-   "speed": 0.77
+   "why": "variant: too slow (0.40x real time)",
+   "speed": 0.4
   },
   {
    "name": "dlaCiebie.tv (1080p)",
@@ -142,10 +148,9 @@
    "why": "HTTP 404"
   },
   {
-   "name": "Telewizja Regionalna Zary",
-   "url": "https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8",
-   "why": "variant: too slow (1.05x real time)",
-   "speed": 1.05
+   "name": "Telewizja Jaslo (720p)",
+   "url": "https://cdn01.aztv.pl/live_tvjaslo/live_tvjaslo.stream/playlist.m3u8",
+   "why": "not a playlist (unknown)"
   },
   {
    "name": "Telewizja Relax (1080p)",
@@ -213,8 +218,8 @@
    "why": "URLError: <urlopen error timed out>"
   },
   {
-   "name": "Twoja.TV (1080p)",
-   "url": "https://stream.twoja.tv/ttv_hls/live.m3u8",
+   "name": "AXN Spin (576i)",
+   "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8",
    "why": "TimeoutError: The read operation timed out"
   },
   {
